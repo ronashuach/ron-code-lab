@@ -1,4 +1,4 @@
-# Intentionally misconfigured lab Terraform. Never applied.
+# Intentionally misconfigured lab Terraform. Never applied. Touched by the existing-issue PR.
 resource "aws_s3_bucket" "lab" {
   bucket = "ron-code-lab-example"
 }
