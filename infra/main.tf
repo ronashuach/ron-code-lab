@@ -20,3 +20,14 @@ resource "aws_security_group" "open" {
     cidr_blocks = ["0.0.0.0/0"]
   }
 }
+
+resource "aws_db_instance" "lab" {
+  identifier          = "ron-code-lab-db"
+  engine              = "mysql"
+  instance_class      = "db.t3.micro"
+  allocated_storage   = 20
+  username            = "labuser"
+  publicly_accessible = true
+  storage_encrypted   = false
+  skip_final_snapshot = true
+}
